@@ -5,9 +5,9 @@
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-assets": "^5.0.24",
+		"automattic/jetpack-assets": "^5.0.25",
 		"automattic/jetpack-image-cdn": "^0.8.7",
-		"automattic/jetpack-connection": "^9.21.1-alpha",
+		"automattic/jetpack-connection": "^9.21.1",
 		"automattic/jetpack-ip": "^0.8.1",
 		"automattic/jetpack-status": "^7.1.3"
 	},

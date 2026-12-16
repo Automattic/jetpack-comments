@@ -5,11 +5,11 @@
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-assets": "^5.0.26-alpha",
+		"automattic/jetpack-assets": "^5.0.26",
 		"automattic/jetpack-image-cdn": "^0.8.7",
-		"automattic/jetpack-connection": "^9.22.0-alpha",
+		"automattic/jetpack-connection": "^9.22.0",
 		"automattic/jetpack-ip": "^0.8.1",
-		"automattic/jetpack-status": "^7.1.4-alpha"
+		"automattic/jetpack-status": "^7.1.4"
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",

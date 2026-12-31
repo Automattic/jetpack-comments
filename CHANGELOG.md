@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.10.0-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Added
+- Leave a note when a comment saves so a subscribe prompt can open after it.
+
 ## [0.9.10] - 2026-12-28
 ### Changed
 - Internal updates.
@@ -196,6 +203,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add an on-site comment form with a textarea, guest name and email fields, and reply threading when the `jetpack_comments_new_hotness` filter returns true. [#51466]
 - Initial version. [#51210]
 
+[0.10.0-alpha]: https://github.com/Automattic/jetpack-comments/compare/v0.9.10...v0.10.0-alpha
 [0.9.10]: https://github.com/Automattic/jetpack-comments/compare/v0.9.9...v0.9.10
 [0.9.9]: https://github.com/Automattic/jetpack-comments/compare/v0.9.8...v0.9.9
 [0.9.8]: https://github.com/Automattic/jetpack-comments/compare/v0.9.7...v0.9.8

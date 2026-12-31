@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Add a subscribe prompt that opens after a comment posts.
 - Leave a note when a comment saves so a subscribe prompt can open after it.
 
 ## [0.9.10] - 2026-12-28

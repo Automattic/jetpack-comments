@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Put the caret in the comment editor on the first click in Safari.
+- Style the subscribe prompt email field to match the comment form on light and dark themes.
 
 ## [0.9.10] - 2026-12-28
 ### Changed

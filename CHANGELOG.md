@@ -14,6 +14,9 @@ This is an alpha version! The changes listed here are not final.
 - Leave a note when a comment saves so a subscribe prompt can open after it.
 - Send the subscribe prompt's yes on WordPress.com.
 
+### Changed
+- Update package dependencies.
+
 ### Fixed
 - Put the caret in the comment editor on the first click in Safari.
 - Style the subscribe prompt email field to match the comment form on light and dark themes.
